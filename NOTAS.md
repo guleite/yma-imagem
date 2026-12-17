@@ -2,6 +2,7 @@
 
 Site de demonstração de layout para a consultora de imagem Yu Mie Ahn. Duas páginas: `index.html` (home) e `quem-e.html`.
 HTML, CSS e JS puros, sem build. Preview local: configuração `yma` do `.claude/launch.json`, porta 5217.
+No ar em https://guleite.github.io/yma-imagem/ (repositório guleite/yma-imagem, GitHub Pages pela branch `main`). Continua com `noindex` de propósito: é demonstração.
 
 ## O que tem em cada seção da home
 
